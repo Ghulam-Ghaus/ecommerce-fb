@@ -1,0 +1,39 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 24px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: opacity 0.2s, background 0.2s, color 0.2s;
+}
+
+.btn--primary {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.btn--light {
+  background: var(--color-beige);
+  color: var(--color-black);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--color-beige);
+  border-color: var(--color-beige);
+}
+
+.btn--primary:hover,
+.btn--light:hover {
+  opacity: 0.85;
+}
+
+.btn--outline:hover {
+  background: var(--color-beige);
+  color: var(--color-black);
+}

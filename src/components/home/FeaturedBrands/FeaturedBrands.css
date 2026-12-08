@@ -1,0 +1,39 @@
+.brands {
+  padding: 56px var(--page-padding);
+}
+
+.brands__row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+}
+
+.brands__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 91px;
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.12em;
+  transition: background 0.2s;
+}
+
+.brands__item:hover {
+  background: var(--color-beige);
+}
+
+@media (max-width: 1024px) {
+  .brands__row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .brands__row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,21 @@
+.product-section {
+  padding: 56px var(--page-padding);
+}
+
+.product-section__row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+@media (max-width: 1024px) {
+  .product-section__row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .product-section__row {
+    grid-template-columns: 1fr;
+  }
+}

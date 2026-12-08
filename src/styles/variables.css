@@ -1,0 +1,16 @@
+:root {
+  /* Colors (from Figma variables) */
+  --color-white: #ffffff;
+  --color-black: #111111;
+  --color-beige: #f4efe6;
+  --color-grey: #6f6a63;
+  --color-line: #e6e0d5;
+
+  /* Fonts */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  /* Spacing */
+  --page-padding: 48px;
+  --page-width: 1440px;
+}

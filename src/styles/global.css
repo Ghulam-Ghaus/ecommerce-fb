@@ -1,0 +1,11 @@
+body {
+  font-family: var(--font-body);
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+.container {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0 var(--page-padding);
+}

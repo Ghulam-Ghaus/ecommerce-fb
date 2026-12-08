@@ -1,0 +1,40 @@
+.reviews {
+  padding: 56px var(--page-padding);
+}
+
+.reviews__row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.reviews__card {
+  background: var(--color-beige);
+  border-radius: 6px;
+  padding: 28px;
+}
+
+.reviews__stars {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #c8962e;
+}
+
+.reviews__text {
+  margin-top: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.reviews__author {
+  margin-top: 16px;
+  font-size: 12px;
+  color: var(--color-grey);
+}
+
+@media (max-width: 900px) {
+  .reviews__row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,25 @@
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.section-head__title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1.35;
+  color: var(--color-black);
+}
+
+.section-head__link {
+  font-size: 13px;
+  font-weight: 500;
+  border-bottom: 1px solid var(--color-black);
+  padding-bottom: 2px;
+}
+
+.section-head__link:hover {
+  opacity: 0.65;
+}
